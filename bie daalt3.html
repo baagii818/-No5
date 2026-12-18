@@ -1,0 +1,25 @@
+<html>
+    <head>
+Гараас k бүхэл тоо өгөгдсөн бол 6-ийн цифр хэдэн ширхэг байгаа тоол.
+    </head>
+    <body>
+        <input type="number" id="too"/>
+        <button onclick="bie()">CLICK</button>
+        <p id="demo"></p>
+        <script>
+            function bie(){
+                var a,i,s;
+                a=Number(document.getElementById("too").value);
+                s=0;
+                while(a>0){
+                    i=a%10;
+                    if(i==6){
+                        s=s+1;
+                    }
+                    a=(a-i)/10;
+                }
+                document.getElementById("demo").innerHTML=s;
+            }
+        </script>
+    </body>
+</html>

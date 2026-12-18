@@ -1,0 +1,21 @@
+<html>
+    <head>
+Гараас өгөгдсөн бүхэл тоо 5-тай тэнцүү эсэхийг ол.
+    </head>
+    <body>
+        <input type="number" id="too"/>
+        <button onclick="bie()">CLICK</button>
+        <p id="demo"></p>
+        <script>
+            function bie(){
+                var a,i,s;
+                a=Number(document.getElementById("too").value);
+                s=0;
+                for(i=1; i<=a; i++){
+                    s=s+i;
+                }
+                document.getElementById("demo").innerHTML= s;
+            }
+        </script>
+    </body>
+</html>

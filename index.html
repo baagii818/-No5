@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <style>
+        </style>
+Гараас өгөгдсөн бүхэл тоо 5-тай тэнцүү эсэхийг ол.
+    </head>
+    <body>
+        <input type="number" id="too"/>
+        <button onclick="bie()">CLICK</button>
+        <p id="demo"></p>
+        <script>
+            function bie(){
+                var a;
+                a=document.getElementById("too").value;
+                if(a==5){
+                    document.getElementById("demo").innerHTML="5tai tentsuu";
+                }
+                else{
+                    document.getElementById("demo").innerHTML="tentsuu bish";
+                }
+            }
+        </script>
+    </body>
+</html>
